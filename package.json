@@ -1,0 +1,14 @@
+{
+  "name": "evexa-event-platform",
+  "version": "1.0.0",
+  "description": "Smart Event Registration, Ticketing & Attendance Platform",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix frontend",
+    "start:backend": "node backend/server.js",
+    "start:frontend": "npm run dev --prefix frontend",
+    "dev": "concurrently \"npm run start:backend\" \"npm run start:frontend\""
+  },
+  "dependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
